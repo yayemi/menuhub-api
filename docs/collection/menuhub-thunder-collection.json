@@ -1,0 +1,263 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "MenuHub API",
+    "collectionId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+    "dateExported": "2026-12-09T16:02:45.123Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "386a4fa9-9f9f-4532-8da5-91ff1080c6f3",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "http://localhost:3000/products",
+            "url": "{{baseUrl}}/products",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-09T14:55:59.141Z",
+            "modified": "2026-12-09T14:55:59.141Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "69e641192bbbfb627e2a91e725499f22f0c232b7aeb49b4ef1e34dc47a9cb9bc"
+            }
+        },
+        {
+            "_id": "804dc59f-feff-4d2c-8cac-16f7548fbc6e",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products?category_id=1",
+            "url": "{{baseUrl}}/products?category_id=1",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-09T15:00:32.482Z",
+            "modified": "2026-12-09T15:00:32.482Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "category_id",
+                    "value": "1",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "f04d3a7a-ff63-4b5c-9966-ec591232663f",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products?search=Burger",
+            "url": "{{baseUrl}}/products?search=Burger",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-09T15:01:23.438Z",
+            "modified": "2026-12-09T15:01:23.438Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "search",
+                    "value": "Burger",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "4bbeb825-2637-4bdc-8f9d-69b204271990",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products?",
+            "url": "{{baseUrl}}/products?available=true",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-09T15:02:37.261Z",
+            "modified": "2026-12-09T15:02:37.261Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "available",
+                    "value": "true",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "3d643370-31e5-41da-8911-88b065f8caa6",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products/:id",
+            "url": "{{baseUrl}}/products/2",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2026-12-09T15:06:06.652Z",
+            "modified": "2026-12-09T15:06:06.653Z",
+            "headers": []
+        },
+        {
+            "_id": "ff610e57-5e63-4e7a-bab6-5e71961ca36e",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products/details",
+            "url": "{{baseUrl}}/products/details",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-12-09T15:07:24.137Z",
+            "modified": "2026-12-09T15:07:24.137Z",
+            "headers": []
+        },
+        {
+            "_id": "bb39eede-c21e-43b6-b43e-0199b30e0194",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products",
+            "url": "{{baseUrl}}/products",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2026-12-09T15:12:57.912Z",
+            "modified": "2026-12-09T15:12:57.912Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"category_id\": 1,",
+                    "  \"name\": \"Chicken Burger\",",
+                    "  \"description\": \"Hambúrguer artesanal de frango com queijo\",",
+                    "  \"price\": 28.90,",
+                    "  \"image_url\": null,",
+                    "  \"is_available\": true",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "31847b822ae9e05294779cc131156fee5e2b5c40d7200a5522e438e889b946de"
+            }
+        },
+        {
+            "_id": "9033aefe-b70b-42a4-941a-e0a55a5c6abd",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products/1",
+            "url": "{{baseUrl}}/products/1",
+            "method": "PUT",
+            "sortNum": 80000,
+            "created": "2026-12-09T15:18:55.912Z",
+            "modified": "2026-12-09T15:18:55.914Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"category_id\": 1,",
+                    "  \"name\": \"Classic Burger Especial\",",
+                    "  \"description\": \"Pão brioche, carne artesanal, cheddar e molho especial\",",
+                    "  \"price\": 29.90,",
+                    "  \"image_url\": null,",
+                    "  \"is_available\": true",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "31847b822ae9e05294779cc131156fee5e2b5c40d7200a5522e438e889b946de"
+            }
+        },
+        {
+            "_id": "96e7ff1b-7533-40cc-8aa9-d631cad4bd4b",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/products/2",
+            "url": "{{baseUrl}}/products/3",
+            "method": "DELETE",
+            "sortNum": 90000,
+            "created": "2026-12-09T15:21:42.168Z",
+            "modified": "2026-12-09T15:21:42.168Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"admin@menuhub.com\",",
+                    "  \"password\": \"MenuHub@2026\"",
+                    "",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "31847b822ae9e05294779cc131156fee5e2b5c40d7200a5522e438e889b946de"
+            }
+        },
+        {
+            "_id": "3db465e8-ce24-4807-aeec-e7059facc6dd",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/auth/register",
+            "url": "{{baseUrl}}/auth/register",
+            "method": "POST",
+            "sortNum": 100000,
+            "created": "2026-12-09T15:25:48.170Z",
+            "modified": "2026-12-09T15:25:48.170Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"name\": \"Maria Silva\",",
+                    "  \"email\": \"maria.teste@menuhub.com\",",
+                    "  \"password\": \"Maria123456\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "0f97b347-7ff7-4788-abae-c25733ebaa1b",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/auth/login",
+            "url": "{{baseUrl}}/auth/login",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-12-09T15:27:35.464Z",
+            "modified": "2026-12-09T15:27:35.464Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"maria.teste@menuhub.com\",",
+                    "  \"password\": \"Maria123456\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9ab63ee8-bb0e-4b4a-9898-e0ab25bb6d0d",
+            "colId": "8ca78b0d-84b2-4a65-8f87-72af3b7c188f",
+            "containerId": "",
+            "name": "{{baseUrl}}/auth/login",
+            "url": "{{baseUrl}}/auth/login",
+            "method": "GET",
+            "sortNum": 120000,
+            "created": "2026-12-09T15:28:14.013Z",
+            "modified": "2026-12-09T15:28:14.013Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"name\": \"Maria Silva\",",
+                    "  \"email\": \"maria.teste@menuhub.com\",",
+                    "  \"password\": \"Maria123456\"",
+                    "}"
+                ],
+                "form": []
+            }
+        }
+    ],
+    "ref": "1bYwC_OWghGfEDMn8BkeMC1nH09WNxmUfXbyhEV98jwLwLiMEL2Zld49Uc0tgaYPt4YhmgrMtj9UkunRLiyCMA"
+}
